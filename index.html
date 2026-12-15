@@ -184,7 +184,6 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
   <div class="wrap nav-inner">
     <a class="logo" href="#top">BHARATI<span>.</span></a>
     <nav class="menu">
-      <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
@@ -203,7 +202,6 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
         <p class="sub">I troubleshoot production incidents end to end: logs, SQL and REST APIs, monitoring dashboards and P1/P2 bridges, with ITIL incident, problem and change management and RCA written up afterwards. I have supported IAM platforms and a US healthcare ride platform for global clients across the UK, USA and Pacific regions.</p>
         <div class="cta">
           <a class="btn btn-dark" href="#experience">See my experience <span class="arr">→</span></a>
-          <a class="btn btn-ghost" href="#projects">Projects</a>
         </div>
         <div class="hero-links">
           <span>Bengaluru, India</span>
@@ -215,54 +213,6 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
       </div>
       <div class="hero-photo">
         <div class="photo-ring"><img src="assets/bharati.jpg" alt="Bharati Mudigoudra" width="720" height="720" /></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section alt" id="projects">
-    <div class="wrap">
-      <p class="eyebrow">Selected work</p>
-      <h2>Things I've built.</h2>
-      <p class="section-sub">Support work is my day job. These are the AI and machine learning projects I built alongside it, mostly in Python, and they are where my SQL, API and debugging habits turn into products.</p>
-
-      <div class="cards">
-        <article class="card reveal">
-          <div class="tags"><em>Live</em><em>Hackathon</em></div>
-          <h3>ZeroQueue - AI Gift-Card Support Copilot</h3>
-          <p class="meta">Built for the HiDevs YC Fall 2026 "Moss Zero-Latency Builder Sprint"</p>
-          <p>An AI support copilot for gift-card help desks. Customers ask in plain language or upload a voucher screenshot, and the app answers only from a grounded knowledge base of 100 brands, with citations and a confidence score. When the knowledge base has no real answer, it hands the chat to a human through Intercom instead of guessing.</p>
-          <ul>
-            <li>Python + FastAPI backend with a RAG pipeline over a 100-brand knowledge base indexed in Moss (minilm embeddings, hybrid search)</li>
-            <li>Voucher screenshot upload with Tesseract OCR, and clarifying questions for unclear requests</li>
-            <li>Human handoff through the Intercom REST API, with agent replies shown live in the chat</li>
-            <li>One Docker container, deployed on Render, with a pytest test suite</li>
-          </ul>
-          <div class="stack"><span>Python</span><span>FastAPI</span><span>RAG</span><span>Moss</span><span>Tesseract OCR</span><span>Intercom API</span><span>Docker</span><span>Render</span><span>Pytest</span></div>
-        </article>
-
-        <article class="card reveal">
-          <h3>Autonomous Lead Enrichment Agent</h3>
-          <p>A Python agent that crawls company websites with Playwright and extracts structured lead data: company overview, target audience, public contacts and leadership. Orchestrated as a LangGraph state graph with automatic retry on failed extractions, Pydantic-validated output, JSON/CSV export and token usage logging.</p>
-          <div class="stack"><span>Python</span><span>LangGraph</span><span>Playwright</span><span>Groq LLM</span><span>Pydantic</span></div>
-        </article>
-
-        <article class="card reveal">
-          <h3>Medical Chatbot using Generative AI</h3>
-          <p>A RAG chatbot that grounds LLaMA 3 answers in a medical knowledge base. The book content is chunked, embedded and stored in Pinecone, and a Flask API connects retrieval, LLM inference and the chat app. Deployed on AWS Bedrock, Lambda and API Gateway.</p>
-          <div class="stack"><span>Python</span><span>LangChain</span><span>Pinecone</span><span>LLaMA 3</span><span>Flask</span><span>AWS</span></div>
-        </article>
-
-        <article class="card reveal">
-          <h3>Fire &amp; Smoke Detection</h3>
-          <p>Fine-tuned YOLO11 on a custom annotated fire and smoke dataset, reaching 92.2% mAP@0.5 (Fire 92.6%, Smoke 91.8%) and an F1-score of 0.89. Built OpenCV image and video inference with per-frame bounding boxes and confidence scores for continuous monitoring.</p>
-          <div class="stack"><span>YOLO11</span><span>OpenCV</span><span>Python</span><span>Computer Vision</span></div>
-        </article>
-
-        <article class="card reveal">
-          <h3>Video Context Extractor</h3>
-          <p>A Python tool that pulls the transcript from YouTube, Instagram and LinkedIn video links for note-making and revision. Uses captions when available, otherwise downloads the audio temporarily and transcribes it with Faster-Whisper.</p>
-          <div class="stack"><span>Python</span><span>yt-dlp</span><span>Faster-Whisper</span></div>
-        </article>
       </div>
     </div>
   </section>

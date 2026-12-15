@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bharati Mudigoudra | L2/L3 Production Support Engineer</title>
+<meta name="description" content="Bharati Mudigoudra - L2/L3 Production Support Engineer in Bengaluru with 3.6 years of application and production support, IAM and US healthcare platform experience." />
+<meta name="theme-color" content="#0b1220" />
+<meta property="og:title" content="Bharati Mudigoudra | L2/L3 Production Support Engineer" />
+<meta property="og:description" content="3.6 years of L2/L3 application and production support: SQL, Unix, REST APIs, ITIL incident and problem management." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23a5b4fc'%3EB%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#0b1220;
+  --surface:#111a2e;
+  --surface-alt:#0e1627;
+  --ink:#e8edf7;
+  --muted:#9aa7bd;
+  --line:#1f2b45;
+  --indigo:#818cf8;
+  --violet:#a78bfa;
+  --green:#34d399;
+  --grad:linear-gradient(100deg,#6366f1,#a78bfa);
+  --radius:20px;
+  --font-head:"Space Grotesk",system-ui,sans-serif;
+  --font-body:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  background-image:radial-gradient(circle,#18233d 1px,transparent 1px);
+  background-size:34px 34px;
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:16px;
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+
+/* floating glows */
+.glow{position:fixed;border-radius:50%;filter:blur(110px);pointer-events:none;z-index:0;opacity:.28}
+.glow-a{width:480px;height:480px;top:-160px;right:-120px;background:radial-gradient(circle,#4338ca 0%,#312e81 55%,transparent 75%);animation:drift 16s ease-in-out infinite alternate}
+.glow-b{width:420px;height:420px;bottom:-180px;left:-140px;background:radial-gradient(circle,#0f766e 0%,#1e1b4b 60%,transparent 78%);animation:drift 19s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(40px,30px) scale(1.08)}}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(11,18,32,.82);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.logo{font-family:var(--font-head);font-weight:700;font-size:19px;letter-spacing:.06em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.logo span{color:var(--indigo)}
+.menu{display:flex;align-items:center;gap:24px}
+.menu a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500;transition:color .2s;white-space:nowrap}
+.menu a:hover{color:var(--indigo)}
+.menu a.btn-nav{background:var(--grad);color:#fff;padding:9px 20px;border-radius:999px;font-size:14px;font-weight:600;box-shadow:0 6px 18px rgba(99,102,241,.28);transition:transform .2s,box-shadow .2s}
+.menu a.btn-nav:hover{transform:translateY(-1px);color:#fff;box-shadow:0 10px 24px rgba(99,102,241,.36)}
+
+/* hero */
+.hero{position:relative;z-index:1;padding:76px 0 88px;display:flex;flex-direction:column;justify-content:center;min-height:calc(100dvh - 64px)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:26px;width:fit-content;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s ease-out infinite;flex:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.5)}70%{box-shadow:0 0 0 8px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+h1{font-family:var(--font-head);font-size:clamp(36px,6.4vw,68px);font-weight:700;letter-spacing:-.03em;line-height:1.07;margin-bottom:24px}
+.nb{white-space:nowrap}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;position:relative;white-space:nowrap}
+.grad::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:4px;border-radius:4px;background:linear-gradient(100deg,#6366f1,#a78bfa,#ec4899);opacity:.85}
+.lead{font-size:19px;color:var(--ink);max-width:640px;margin-bottom:14px;font-weight:500}
+.sub{color:var(--muted);max-width:620px;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
+.btn-dark{background:var(--grad);color:#fff;box-shadow:0 8px 22px rgba(99,102,241,.3)}
+.btn-dark:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(99,102,241,.4)}
+.btn-dark .arr{transition:transform .2s}
+.btn-dark:hover .arr{transform:translateX(4px)}
+.btn-ghost{color:var(--ink);border-color:#2a3a5e;background:transparent}
+.btn-ghost:hover{border-color:var(--indigo);color:var(--indigo);transform:translateY(-2px)}
+.hero-links{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.hero-links span,.hero-links a{display:inline-flex;align-items:center;gap:7px;color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.hero-links a:hover{color:var(--indigo)}
+.hero-links svg{width:17px;height:17px;flex:none}
+.hero-photo{display:flex;justify-content:center}
+.photo-ring{position:relative;width:min(320px,72vw);aspect-ratio:1;border-radius:50%;padding:6px;background:var(--grad);box-shadow:0 0 70px rgba(99,102,241,.45);overflow:hidden}
+.photo-ring img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:cover;object-position:50% 20%;border-radius:50%;background:#111a2e;display:block}
+
+/* sections */
+.section{position:relative;z-index:1;padding:88px 0}
+.section.alt{background:var(--surface-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--indigo);margin-bottom:14px}
+h2{font-family:var(--font-head);font-size:clamp(28px,4.4vw,44px);font-weight:700;letter-spacing:-.02em;line-height:1.12;margin-bottom:14px}
+.section-sub{color:var(--muted);max-width:660px;margin-bottom:42px}
+
+/* cards */
+.cards{display:grid;gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);border-color:#31406b;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.card h3{font-family:var(--font-head);font-size:20px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px;line-height:1.3}
+.card .meta{color:var(--muted);font-size:14px;margin-bottom:14px}
+.card p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.card ul{list-style:none;display:grid;gap:9px;margin:0 0 16px}
+.card li{position:relative;padding-left:20px;color:var(--muted);font-size:14.7px}
+.card li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:2px;background:var(--grad)}
+.stack{display:flex;flex-wrap:wrap;gap:8px}
+.stack span{font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:999px;background:#172240;color:#c7d2fe;border:1px solid #26365c}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tags em{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:rgba(52,211,153,.12);color:var(--green);border:1px solid rgba(52,211,153,.3)}
+
+/* experience */
+.role{display:grid;grid-template-columns:1fr;gap:6px;margin-bottom:8px}
+.role h3{font-family:var(--font-head);font-size:21px;font-weight:600;line-height:1.3}
+.role .when{color:var(--indigo);font-size:13.5px;font-weight:700;letter-spacing:.02em}
+.role .where{color:var(--muted);font-size:14.5px}
+.proj{display:inline-block;font-size:13px;font-weight:600;color:#c7d2fe;background:#172240;border:1px solid #26365c;border-radius:8px;padding:4px 10px;margin:10px 0 16px}
+
+/* skills */
+.skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.skill h4{font-family:var(--font-head);font-size:15px;font-weight:600;margin-bottom:8px;color:var(--ink)}
+.skill p{color:var(--muted);font-size:14.3px}
+
+/* education + beyond */
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}
+.edu h3{font-family:var(--font-head);font-size:19px;font-weight:600;margin-bottom:6px}
+.edu .meta{color:var(--muted);font-size:14px;margin-bottom:6px}
+.edu .grade{color:var(--green);font-size:14px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
+.chips span{font-size:13px;font-weight:600;color:#c7d2fe;background:#172240;border:1px solid #26365c;border-radius:999px;padding:6px 13px}
+
+/* contact */
+.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:34px;display:grid;gap:22px}
+.contact-rows{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.crow .lbl{font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.crow .val{font-size:15.5px;font-weight:600;color:var(--ink);word-break:break-word}
+.link-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn-li{display:inline-flex;align-items:center;gap:9px;padding:12px 24px;border-radius:999px;background:var(--grad);color:#fff;text-decoration:none;font-size:15px;font-weight:600;box-shadow:0 8px 22px rgba(99,102,241,.3);transition:transform .2s,box-shadow .2s}
+.btn-li:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(99,102,241,.4)}
+.btn-li svg{width:18px;height:18px}
+
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13.5px;position:relative;z-index:1}
+.foot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+
+@media(prefers-reduced-motion:reduce){
+  .glow-a,.glow-b,.pulse{animation:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-photo{order:-1}
+  .photo-ring{width:190px}
+  .skill-grid{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .contact-rows{grid-template-columns:1fr;gap:16px}
+}
+@media(max-width:720px){
+  .nav-inner{height:60px;padding:0;gap:12px}
+  .logo{font-size:17px}
+  .menu{gap:0}
+  .menu a:not(.btn-nav){display:none}
+  .menu a.btn-nav{padding:8px 18px;font-size:13.5px}
+  .hero{padding:52px 0 64px;min-height:0}
+  .section{padding:64px 0}
+  h1{font-size:clamp(32px,9vw,44px)}
+  .lead{font-size:17px}
+  .card{padding:22px}
+  .contact-card{padding:24px}
+  .cta .btn{padding:12px 22px;font-size:14.5px}
+  .wrap{padding:0 18px}
+}
+</style>
+</head>
+<body>
+<div class="glow glow-a"></div>
+<div class="glow glow-b"></div>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">BHARATI<span>.</span></a>
+    <nav class="menu">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a class="btn-nav" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="status"><span class="pulse"></span>Open to Application &amp; Production Support roles · Immediate joiner</div>
+        <h1>I keep production apps <span class="grad">running.</span></h1>
+        <p class="lead">Hi, I'm Bharati Mudigoudra, an L2/L3 Production Support Engineer in Bengaluru with 3.6 years of application and production support experience.</p>
+        <p class="sub">I troubleshoot production incidents end to end: logs, SQL and REST APIs, monitoring dashboards and P1/P2 bridges, with ITIL incident, problem and change management and RCA written up afterwards. I have supported IAM platforms and a US healthcare ride platform for global clients across the UK, USA and Pacific regions.</p>
+        <div class="cta">
+          <a class="btn btn-dark" href="#experience">See my experience <span class="arr">→</span></a>
+          <a class="btn btn-ghost" href="#projects">Projects</a>
+        </div>
+        <div class="hero-links">
+          <span>Bengaluru, India</span>
+          <a href="https://www.linkedin.com/in/bharati-mudigoudra-64b05b272/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95C20.3 8.75 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2.02-3.3-2.02 0-2.33 1.57-2.33 3.2V21H9z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-ring"><img src="bharati.jpg" alt="Bharati Mudigoudra" width="720" height="720" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="projects">
+    <div class="wrap">
+      <p class="eyebrow">Selected work</p>
+      <h2>Things I've built.</h2>
+      <p class="section-sub">Support work is my day job. These are the AI and machine learning projects I built alongside it, mostly in Python, and they are where my SQL, API and debugging habits turn into products.</p>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="tags"><em>Live</em><em>Hackathon</em></div>
+          <h3>ZeroQueue - AI Gift-Card Support Copilot</h3>
+          <p class="meta">Built for the HiDevs YC Fall 2026 "Moss Zero-Latency Builder Sprint"</p>
+          <p>An AI support copilot for gift-card help desks. Customers ask in plain language or upload a voucher screenshot, and the app answers only from a grounded knowledge base of 100 brands, with citations and a confidence score. When the knowledge base has no real answer, it hands the chat to a human through Intercom instead of guessing.</p>
+          <ul>
+            <li>Python + FastAPI backend with a RAG pipeline over a 100-brand knowledge base indexed in Moss (minilm embeddings, hybrid search)</li>
+            <li>Voucher screenshot upload with Tesseract OCR, and clarifying questions for unclear requests</li>
+            <li>Human handoff through the Intercom REST API, with agent replies shown live in the chat</li>
+            <li>One Docker container, deployed on Render, with a pytest test suite</li>
+          </ul>
+          <div class="stack"><span>Python</span><span>FastAPI</span><span>RAG</span><span>Moss</span><span>Tesseract OCR</span><span>Intercom API</span><span>Docker</span><span>Render</span><span>Pytest</span></div>
+        </article>
+
+        <article class="card reveal">
+          <h3>Autonomous Lead Enrichment Agent</h3>
+          <p>A Python agent that crawls company websites with Playwright and extracts structured lead data: company overview, target audience, public contacts and leadership. Orchestrated as a LangGraph state graph with automatic retry on failed extractions, Pydantic-validated output, JSON/CSV export and token usage logging.</p>
+          <div class="stack"><span>Python</span><span>LangGraph</span><span>Playwright</span><span>Groq LLM</span><span>Pydantic</span></div>
+        </article>
+
+        <article class="card reveal">
+          <h3>Medical Chatbot using Generative AI</h3>
+          <p>A RAG chatbot that grounds LLaMA 3 answers in a medical knowledge base. The book content is chunked, embedded and stored in Pinecone, and a Flask API connects retrieval, LLM inference and the chat app. Deployed on AWS Bedrock, Lambda and API Gateway.</p>
+          <div class="stack"><span>Python</span><span>LangChain</span><span>Pinecone</span><span>LLaMA 3</span><span>Flask</span><span>AWS</span></div>
+        </article>
+
+        <article class="card reveal">
+          <h3>Fire &amp; Smoke Detection</h3>
+          <p>Fine-tuned YOLO11 on a custom annotated fire and smoke dataset, reaching 92.2% mAP@0.5 (Fire 92.6%, Smoke 91.8%) and an F1-score of 0.89. Built OpenCV image and video inference with per-frame bounding boxes and confidence scores for continuous monitoring.</p>
+          <div class="stack"><span>YOLO11</span><span>OpenCV</span><span>Python</span><span>Computer Vision</span></div>
+        </article>
+
+        <article class="card reveal">
+          <h3>Video Context Extractor</h3>
+          <p>A Python tool that pulls the transcript from YouTube, Instagram and LinkedIn video links for note-making and revision. Uses captions when available, otherwise downloads the audio temporarily and transcribes it with Faster-Whisper.</p>
+          <div class="stack"><span>Python</span><span>yt-dlp</span><span>Faster-Whisper</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <p class="eyebrow">Experience</p>
+      <h2>3.6 years in production support.</h2>
+      <p class="section-sub">L2/L3 application support for a US healthcare ride platform and an IAM product, on 24/7 shifts for global clients.</p>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="role">
+            <span class="when">06/2025 – 04/2026</span>
+            <h3>Application Support Engineer · Resource Pro Operational Solutions Pvt Ltd</h3>
+            <span class="where">Bengaluru</span>
+          </div>
+          <span class="proj">Project: Call The Car (CCERRTS)</span>
+          <ul>
+            <li>Managed the CCERRTS application end to end, handling onboarding and offboarding, password resets and access issues for Microsoft Outlook, Teams, Net Cracker and Azure VPN.</li>
+            <li>Resolved application incidents by troubleshooting logs, configurations and user-reported defects, including Medi route issues, Microsoft Defender alerts, ride request errors and Uber and Lyft access issues.</li>
+            <li>Monitored API issues in Grafana (Lyft and Uber request and response dashboards, HTTP 500, 401/403 and database error dashboards) and worked with the Dev/Ops team to resolve them and reduce downtime.</li>
+            <li>Created and managed user accounts in Microsoft Entra ID to keep application access secure.</li>
+            <li>Wrote SQL queries to validate data issues and update member IDs and driver vehicle details, and worked on REST API issues for Medi route dispatch.</li>
+            <li>Monitored production queues and prioritized tickets to meet SLA commitments, keeping incident records in Jira and Freshdesk with clear updates and resolution notes.</li>
+            <li>Generated daily, weekly and monthly Power BI and SSRS reports with the data engineering team using SQL Server Management Studio, and ran jobs using PowerShell and SFTP scripts.</li>
+          </ul>
+          <div class="stack"><span>SQL</span><span>Grafana</span><span>Microsoft Entra ID</span><span>REST APIs</span><span>Jira</span><span>Freshdesk</span><span>Power BI</span><span>SSRS</span><span>PowerShell</span><span>Azure</span></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="role">
+            <span class="when">11/2022 – 05/2025</span>
+            <h3>L2/L3 Production Support Engineer · Softalk Technologies Pvt Ltd</h3>
+            <span class="where">Bengaluru</span>
+          </div>
+          <span class="proj">Project: CVS Pharmacy - IAM Product</span>
+          <ul>
+            <li>Delivered L2/L3 production support for IAM and IGA platforms, troubleshooting provisioning, workflow, reconciliation and synchronization failures, connector and adapter errors, API failures and application-level incidents.</li>
+            <li>Monitored IAM production environments and application health using AWS CloudWatch, PagerDuty, scheduled jobs, workflow monitoring and system health checks, responding to alerts proactively.</li>
+            <li>Monitored Joiner, Mover, Leaver, New Hire, Rehire, Termination, RBAC, IGA and bulk provisioning workflows so identity lifecycle transactions processed across integrated target systems.</li>
+            <li>Handled critical P1/P2 production incidents and application outages end to end: technical investigation, recovery coordination and validation of complete service restoration.</li>
+            <li>Performed root cause analysis on critical and recurring incidents and implemented permanent corrective and preventive actions, reducing recurrence, manual intervention and MTTR.</li>
+            <li>Troubleshot authentication and authorization issues involving LDAP, Active Directory, SAML, OAuth and SCIM.</li>
+            <li>Used SQL/MySQL, Postman REST APIs and Linux (log analysis, service restarts, disk-space checks) for backend analysis, prepared RCA reports, SOPs and knowledge base articles, mentored junior support engineers, and supported production deployments and patches with post-release validation.</li>
+          </ul>
+          <div class="stack"><span>IAM / IGA</span><span>AWS CloudWatch</span><span>PagerDuty</span><span>LDAP</span><span>SAML</span><span>OAuth</span><span>SCIM</span><span>Linux</span><span>Postman</span><span>Zendesk</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="skills">
+    <div class="wrap">
+      <p class="eyebrow">Skills</p>
+      <h2>What I work with.</h2>
+      <p class="section-sub">The toolset I use daily across incidents, monitoring, data checks and deployments.</p>
+      <div class="skill-grid">
+        <div class="skill reveal"><h4>Support &amp; ITSM</h4><p>L1/L2/L3 application and production support, incident, problem and change management, ITIL framework, root cause analysis (RCA), escalation and SLA management, ticket handling, knowledge base and SOPs, 24/7 global client support</p></div>
+        <div class="skill reveal"><h4>Monitoring &amp; debugging</h4><p>AWS CloudWatch, PagerDuty, Grafana, Splunk, Kibana, Apache/TomEE and application logs, Postman (REST APIs), Linux shell, production and application monitoring</p></div>
+        <div class="skill reveal"><h4>Ticketing tools</h4><p>Jira, Zendesk, Freshdesk, ServiceNow, BMC Remedy, Salesforce CRM</p></div>
+        <div class="skill reveal"><h4>Databases</h4><p>SQL, Oracle SQL/PLSQL, MySQL, SQL Server, complex SQL joins, MongoDB/NoSQL</p></div>
+        <div class="skill reveal"><h4>APIs &amp; integration</h4><p>REST APIs and API debugging, SCIM, LDAP, Active Directory, Microsoft Entra ID, SAML, OAuth</p></div>
+        <div class="skill reveal"><h4>Cloud &amp; platforms</h4><p>AWS, Azure, AWS IAM, Microsoft 365 (O365), Snowflake, SaaS product support</p></div>
+        <div class="skill reveal"><h4>Scripting &amp; DevOps</h4><p>Python (pandas, JSON data processing), PowerShell, shell scripting, Git, CI/CD (Jenkins, DevOps), deployment support</p></div>
+        <div class="skill reveal"><h4>Operating systems</h4><p>Windows, Unix, Linux</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="wrap">
+      <p class="eyebrow">Education &amp; languages</p>
+      <h2>The basics.</h2>
+      <div class="two" style="margin-top:34px">
+        <div class="card edu reveal">
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p class="meta">Sahyadri Science College, Kuvempu University · Shimoga · 2019 – 2022</p>
+          <p class="grade">First Class, 74.5%</p>
+        </div>
+        <div class="card reveal">
+          <h3 style="margin-bottom:6px">Languages</h3>
+          <p class="meta">English, Hindi, Kannada, Telugu</p>
+          <h3 style="margin:16px 0 6px">Beyond work</h3>
+          <div class="chips"><span>Chess</span><span>Badminton</span><span>Cooking</span><span>Indoor gardening</span><span>Reading</span><span>Writing</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's talk.</h2>
+      <p class="section-sub">Open to application support, production support and product support roles. Available immediately.</p>
+      <div class="contact-card reveal">
+        <div class="contact-rows">
+          <div class="crow"><div class="lbl">Email</div><div class="val">bharativm911@gmail.com</div></div>
+          <div class="crow"><div class="lbl">Phone</div><div class="val">+91 90141 06267</div></div>
+          <div class="crow"><div class="lbl">Location</div><div class="val">Bengaluru, Karnataka 560029</div></div>
+        </div>
+        <div class="link-row">
+          <a class="btn-li" href="https://www.linkedin.com/in/bharati-mudigoudra-64b05b272/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95C20.3 8.75 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2.02-3.3-2.02 0-2.33 1.57-2.33 3.2V21H9z"/></svg>
+            Connect on LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="yr">2026</span> Bharati Mudigoudra · Bengaluru, India</span>
+    <span>L2/L3 Production Support Engineer</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
